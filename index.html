@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles-container"></div>
+    
+    <!-- Section 1: Welcome -->
+    <section id="welcome-section" class="screen active">
+        <div class="glass-panel">
+            <h1 class="fade-in-text">Hey Chetana...</h1>
+            <p class="fade-in-text delay-1">I made something special just for you.</p>
+            <button id="start-btn" class="glow-btn fade-in-text delay-2">Open it</button>
+        </div>
+    </section>
+
+    <!-- Section 2: Reasons Gallery -->
+    <section id="gallery-section" class="screen hidden">
+        <h2 class="section-title">Just a few reasons why you're amazing...</h2>
+        <p class="subtitle">(Click to reveal)</p>
+        <div class="cards-container">
+            <div class="flip-card" onclick="this.classList.toggle('flipped'); checkCards()">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('images/IMG_20260714_223116.jpg'); background-size: cover; background-position: center; color: white; border: 2px solid rgba(255,255,255,0.2);">
+                        <div class="card-icon">💖</div>
+                        <span>Reason #1</span>
+                    </div>
+                    <div class="flip-card-back" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url('images/IMG_20260714_223116.jpg'); background-size: cover; background-position: center; border: 2px solid rgba(255,255,255,0.2);">
+                        <p>Your smile brightens up any room.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped'); checkCards()">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('images/IMG_20260714_223124.jpg'); background-size: cover; background-position: center; color: white; border: 2px solid rgba(255,255,255,0.2);">
+                        <div class="card-icon">✨</div>
+                        <span>Reason #2</span>
+                    </div>
+                    <div class="flip-card-back" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url('images/IMG_20260714_223124.jpg'); background-size: cover; background-position: center; border: 2px solid rgba(255,255,255,0.2);">
+                        <p>You have the most infectious laugh.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped'); checkCards()">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('images/IMG_20260714_223136.jpg'); background-size: cover; background-position: center; color: white; border: 2px solid rgba(255,255,255,0.2);">
+                        <div class="card-icon">💭</div>
+                        <span>Reason #3</span>
+                    </div>
+                    <div class="flip-card-back" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url('images/IMG_20260714_223136.jpg'); background-size: cover; background-position: center; border: 2px solid rgba(255,255,255,0.2);">
+                        <p>Our conversations are always my favorite part of the day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button id="next-btn" class="glow-btn hidden">Continue ❤️</button>
+    </section>
+
+    <!-- Section 3: The Letter & Question -->
+    <section id="letter-section" class="screen hidden">
+        <div class="letter-container glass-panel">
+            <div id="typed-text"></div>
+            <div id="question-container" class="hidden">
+                <h2 class="question-text">Will you go out with me?</h2>
+                <div class="button-group">
+                    <button id="yes-btn" class="glow-btn success">Yes!</button>
+                    <button id="no-btn" class="glow-btn danger">No</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Success -->
+    <section id="success-section" class="screen hidden">
+        <div class="glass-panel text-center">
+            <h1 class="success-title">Yay! 🎉</h1>
+            <p>I can't wait. Let's make some amazing memories together.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

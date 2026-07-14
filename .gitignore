@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Node (just in case you add dependencies later)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Temporary files
+*.log
+tmp/
+temp/
+
+# Ignore images folder
+images/
